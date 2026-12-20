@@ -1,0 +1,21 @@
+[
+  { "id": "item-milk", "name": "서울우유 1L", "category": "dairy", "quantity": 6, "unit": "팩", "minQuantity": 8, "location": "바 냉장고 하단", "updatedAt": "2026-12-19T13:00:00+09:00" },
+  { "id": "item-oat", "name": "오트 드링크 1L", "category": "dairy", "quantity": 4, "unit": "팩", "minQuantity": 3, "location": "바 냉장고 하단", "updatedAt": "2026-12-17T10:00:00+09:00" },
+  { "id": "item-whip", "name": "휘핑크림 1L", "category": "dairy", "quantity": 0, "unit": "팩", "minQuantity": 2, "location": "바 냉장고 상단", "updatedAt": "2026-12-19T21:50:00+09:00" },
+  { "id": "item-condensed", "name": "연유 500g", "category": "dairy", "quantity": 2, "unit": "통", "minQuantity": 1, "location": "창고 2번 선반", "updatedAt": "2026-12-16T10:00:00+09:00" },
+  { "id": "item-vanilla", "name": "바닐라 시럽", "category": "syrup", "quantity": 1.5, "unit": "병", "minQuantity": 2, "location": "바 시럽 랙", "updatedAt": "2026-12-17T10:00:00+09:00" },
+  { "id": "item-hazelnut", "name": "헤이즐넛 시럽", "category": "syrup", "quantity": 3, "unit": "병", "minQuantity": 2, "location": "바 시럽 랙", "updatedAt": "2026-12-17T10:00:00+09:00" },
+  { "id": "item-caramel", "name": "카라멜 소스", "category": "syrup", "quantity": 2, "unit": "병", "minQuantity": 2, "location": "바 시럽 랙", "updatedAt": "2026-12-17T10:00:00+09:00" },
+  { "id": "item-choco-sauce", "name": "초콜릿 소스", "category": "syrup", "quantity": 0.5, "unit": "병", "minQuantity": 1, "location": "바 시럽 랙", "updatedAt": "2026-12-17T10:00:00+09:00" },
+  { "id": "item-sugar-syrup", "name": "설탕 시럽", "category": "syrup", "quantity": 4, "unit": "병", "minQuantity": 3, "location": "창고 1번 선반", "updatedAt": "2026-12-17T10:00:00+09:00" },
+  { "id": "item-choco-powder", "name": "초코 파우더", "category": "powder", "quantity": 3.5, "unit": "봉", "minQuantity": 2, "location": "창고 1번 선반", "updatedAt": "2026-12-18T21:40:00+09:00" },
+  { "id": "item-matcha", "name": "녹차 파우더", "category": "powder", "quantity": 1, "unit": "봉", "minQuantity": 2, "location": "창고 1번 선반", "updatedAt": "2026-12-17T10:00:00+09:00" },
+  { "id": "item-sweetpotato", "name": "고구마 파우더", "category": "powder", "quantity": 0, "unit": "봉", "minQuantity": 1, "location": "창고 1번 선반", "updatedAt": "2026-12-17T10:00:00+09:00" },
+  { "id": "item-vanilla-powder", "name": "바닐라 파우더", "category": "powder", "quantity": 2, "unit": "봉", "minQuantity": 1, "location": "창고 1번 선반", "updatedAt": "2026-12-17T10:00:00+09:00" },
+  { "id": "item-pretzel", "name": "프레첼", "category": "bakery", "quantity": 5, "unit": "봉", "minQuantity": 4, "location": "냉동고 좌측", "updatedAt": "2026-12-17T10:00:00+09:00" },
+  { "id": "item-croissant", "name": "크루아상 생지", "category": "bakery", "quantity": 2, "unit": "봉", "minQuantity": 3, "location": "냉동고 우측", "updatedAt": "2026-12-19T08:30:00+09:00" },
+  { "id": "item-saltbread", "name": "소금빵 생지", "category": "bakery", "quantity": 6, "unit": "봉", "minQuantity": 4, "location": "냉동고 우측", "updatedAt": "2026-12-17T10:00:00+09:00" },
+  { "id": "item-cookie", "name": "초코칩 쿠키", "category": "bakery", "quantity": 8, "unit": "개", "minQuantity": 6, "location": "쇼케이스 2단", "updatedAt": "2026-12-17T10:00:00+09:00" },
+  { "id": "item-beans", "name": "블렌드 원두 1kg", "category": "etc", "quantity": 4, "unit": "봉", "minQuantity": 3, "location": "창고 3번 선반", "updatedAt": "2026-12-17T10:00:00+09:00" },
+  { "id": "item-cup", "name": "아이스컵 16oz", "category": "etc", "quantity": 3, "unit": "줄", "minQuantity": 5, "location": "카운터 하부장", "updatedAt": "2026-12-17T10:00:00+09:00" }
+]

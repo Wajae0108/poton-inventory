@@ -1,0 +1,7 @@
+[
+  { "id": "hist-005", "itemId": "item-whip", "itemName": "휘핑크림 1L", "unit": "팩", "type": "count", "before": 1, "change": -1, "after": 0, "reason": "마감 실사: 마지막 팩 소진 확인", "createdAt": "2026-12-19T21:50:00+09:00" },
+  { "id": "hist-004", "itemId": "item-milk", "itemName": "서울우유 1L", "unit": "팩", "type": "usage", "before": 12, "change": -6, "after": 6, "reason": "점심 피크 사용분", "createdAt": "2026-12-19T13:00:00+09:00" },
+  { "id": "hist-003", "itemId": "item-croissant", "itemName": "크루아상 생지", "unit": "봉", "type": "disposal", "before": 3, "change": -1, "after": 2, "reason": "냉동고 문 열림으로 해동되어 폐기", "createdAt": "2026-12-19T08:30:00+09:00" },
+  { "id": "hist-002", "itemId": "item-choco-powder", "itemName": "초코 파우더", "unit": "봉", "type": "count", "before": 5, "change": -1.5, "after": 3.5, "reason": "마감 실사: 개봉 봉 잔량 반영", "createdAt": "2026-12-18T21:40:00+09:00" },
+  { "id": "hist-001", "itemId": "item-milk", "itemName": "서울우유 1L", "unit": "팩", "type": "inbound", "before": 2, "change": 10, "after": 12, "reason": "오전 납품", "createdAt": "2026-12-18T09:10:00+09:00" }
+]

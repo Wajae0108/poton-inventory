@@ -1,0 +1,46 @@
+@import 'tailwindcss';
+
+/* 공식 브랜드 자료가 없어 임시로 정한 카페 톤 색상입니다. */
+@theme {
+  --color-cream-50: #fbf7f0;
+  --color-cream-100: #f5eee2;
+  --color-cream-200: #ebdfcc;
+  --color-cream-300: #dccab0;
+  --color-espresso-500: #8a6f5c;
+  --color-espresso-600: #6e5443;
+  --color-espresso-700: #5a4133;
+  --color-espresso-800: #4a3426;
+  --color-espresso-900: #33241a;
+  --color-sage-50: #eef3ec;
+  --color-sage-600: #4f6b4a;
+  --color-sage-700: #3f5a3b;
+  --color-amber-soft: #fbf0d9;
+  --color-amber-ink: #8a5a12;
+  --color-rose-soft: #f9e3df;
+  --color-rose-ink: #a1352a;
+
+  --font-sans: Pretendard, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    background-color: var(--color-cream-50);
+    color: var(--color-espresso-900);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  body {
+    min-height: 100dvh;
+    word-break: keep-all;
+  }
+
+  /* 키보드 사용자를 위한 분명한 포커스 표시 */
+  :focus-visible {
+    outline: 2px solid var(--color-sage-600);
+    outline-offset: 2px;
+  }
+
+  dialog::backdrop {
+    background: rgb(51 36 26 / 0.45);
+  }
+}
